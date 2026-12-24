@@ -4,9 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>multiNegocio</title>
-  <meta name="claude:search" content="Aplicación para llevar varios negocios en un solo lugar: ventas, inventario o choferes. Cada negocio tiene sus propios campos, tabla de registros, totales, búsqueda, importación desde Excel y exportación a CSV. Panel de gestión en gris, negro y verde neón.">
+  <meta name="claude:search" content="Aplicación para llevar varios negocios en un solo lugar: ventas, inventario o choferes. Cada negocio tiene sus propios campos, tabla de registros, totales, búsqueda, importación desde Excel y exportación a CSV. Panel de gestión en oliva oscuro, crema y amarillo, con titulares condensados grandes.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@700&family=Space+Grotesk:wght@400;500;600&display=swap">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -15,7 +15,8 @@
 <main id="login" class="login" hidden>
   <section class="login-marca">
     <p class="logo">multiNegocio</p>
-    <h1>Todos tus negocios, cada uno con su propio registro.</h1>
+    <h1>Un lugar.<br>Todos tus<br>negocios.</h1>
+    <p class="lema">Cada uno con su propio registro</p>
     <p>Define qué datos lleva cada negocio y la tabla, los cálculos y los totales salen solos.</p>
   </section>
   <section class="login-form">
@@ -40,8 +41,8 @@
   <header class="barra">
     <p class="logo">multiNegocio</p>
     <p id="usuario"></p>
-    <button class="btn claro" id="btnReiniciar" hidden>Restablecer</button>
-    <button class="btn claro" id="btnSalir">Salir</button>
+    <button class="btn" id="btnReiniciar" hidden>Restablecer</button>
+    <button class="btn" id="btnSalir">Salir</button>
   </header>
   <div class="cuerpo">
     <nav aria-label="Negocios">

@@ -174,7 +174,7 @@ function pintarPanel() {
     oninput: e => { filtro = e.target.value; limite = POR_PAGINA; pintarDatos(); }
   });
   $('panel').replaceChildren(cabecera, h('div', { class: 'resumen', id: 'resumen' }),
-    h('div', { class: 'panel' }, h('div', { class: 'herramientas' }, buscador, h('p', { class: 'nota', id: 'conteo', role: 'status' }),
+    h('div', { class: 'registros' }, h('div', { class: 'herramientas' }, buscador, h('p', { class: 'nota', id: 'conteo', role: 'status' }),
       h('button', { class: 'btn', onclick: exportar }, VISTA_PREVIA ? 'Copiar CSV' : 'Exportar CSV')),
     h('div', { id: 'datos' })), eliminar);
   pintarDatos();
